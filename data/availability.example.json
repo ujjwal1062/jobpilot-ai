@@ -1,0 +1,9 @@
+﻿{
+  "timezone": "Asia/Kolkata",
+  "available_windows": [
+    {"days": ["Mon", "Tue", "Wed", "Thu", "Fri"], "start": "17:00", "end": "21:00"},
+    {"days": ["Sat", "Sun"], "start": "10:00", "end": "21:00"}
+  ],
+  "college_note": "Classes during day; evenings and weekends free.",
+  "auto_confirm_interviews": false
+}

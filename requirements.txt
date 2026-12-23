@@ -1,0 +1,11 @@
+﻿groq
+google-genai
+python-telegram-bot
+requests
+python-dotenv
+pymupdf
+keyring
+cryptography
+duckduckgo-search
+ddgs
+python-dateutil

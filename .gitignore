@@ -1,0 +1,30 @@
+﻿# Secrets & encrypted secrets
+.env
+.env.*
+!.env.example
+secrets.enc
+*.key
+*.pem
+*.pfx
+
+# Cloud relay with real tokens/keys
+cloud_relay/Code.gs
+
+# Private local database & personal files
+data/jobpilot.db
+data/profile.json
+data/availability.json
+data/*.pdf
+data/cv_final.pdf
+data/knowledge_base/interview_notes/
+data/interviews_ics/
+logs/
+
+# Python / venv / caches
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.DS_Store

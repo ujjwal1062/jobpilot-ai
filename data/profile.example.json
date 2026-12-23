@@ -1,0 +1,22 @@
+﻿{
+  "name": "Your Name",
+  "email": "your.email@example.com",
+  "phone": "+91 0000000000",
+  "location": "City, Country",
+  "github": "https://github.com/yourusername",
+  "linkedin": "https://linkedin.com/in/yourprofile",
+  "cgpa": "8.0/10",
+  "degree": "Bachelor of Computer Applications (BCA)",
+  "target_roles": ["AI/ML Intern", "Data Science Intern", "Applied AI Intern"],
+  "min_stipend_inr": 8000,
+  "availability": "Remote/WFH or Hybrid around Delhi NCR",
+  "skills": ["Python", "PyTorch", "XGBoost", "RAG", "PostgreSQL", "Streamlit"],
+  "projects": {
+    "project_a": {
+      "title": "Project A",
+      "keywords": ["ML", "XGBoost"],
+      "metrics": "Replace with verified metrics",
+      "url": "https://example.com/project-a"
+    }
+  }
+}
