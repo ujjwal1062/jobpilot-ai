@@ -28,3 +28,22 @@ __pycache__/
 *.pyd
 .pytest_cache/
 .DS_Store
+data/browser_profile/
+logs/portal_screenshots/
+logs/portal_autofill_log.csv
+# Playwright browser sessions & portal screenshots
+data/browser_profile/
+logs/portal_screenshots/
+logs/portal_autofill_log.csv
+
+# Playwright/browser leftovers (not used)
+data/browser_profile/
+data/chrome_cdp_profile/
+logs/portal_screenshots/
+logs/portal_autofill_log.csv
+
+# Browser leftovers (not used)
+data/browser_profile/
+data/chrome_cdp_profile/
+logs/portal_screenshots/
+logs/portal_autofill_log.csv
